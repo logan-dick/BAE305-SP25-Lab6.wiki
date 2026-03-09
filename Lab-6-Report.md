@@ -1,0 +1,37 @@
+# Lab 6: Moving with Purpose: Sensing and Mobility
+By: Lindsay Hall and Logan Dick
+
+## Introduction
+This lab focused on using an ultrasonic sensor and motor driver to control the movement of a small robot. The goal was to measure the distance to an object and use that information to prevent collisions. First, the ultrasonic sensor was connected to the RedBoard and programmed to read and send distance measurements through serial communication. Then the motors and motor driver were connected and tested so the robot could move at different speeds and directions. Finally, the distance sensing code was combined with the motor control program, so the motors would stop when an object was detected within 10 cm.
+
+## Methods/Tests
+**Test Equipment:**
+- RedBoard
+- Ultrasonic Sensor
+- Two motors
+- Motor Driver
+- Arduino IDE
+- Ruler
+
+**Part 1:**
+To begin, we hooked up the circuit as shown in the lab manual. Then after connecting it to the computer, we copied and pasted the code for the ultrasonic sensor testing from the link provided into a new sketch on Arduino IDE (as shown in Figure ?). We opened the Serial Monitor from the Tools tab, then observed the change in distance values when objects were close to or far away from the ultrasonic sensor. We then used a calculator as a physical barrier that would be read by the sensor. We then lined up a ruler with the sensor and tested how accurately the readings would be when we moved the calculator a millimeter towards or away from the sensor.
+
+**Part 2:**
+We then moved the ultrasonic sensor to be hooked up at pins 6 and 7. Then we hooked up the motors and motor driver as shown in the lab manual. We then copied and pasted the provided code for the motors into a new sketch in Arduino IDE (as shown in Figures ?, ?, and ?). We then altered the code to fit our system and be able to move the motors in a forward, backward, left, or right direction at a specific speed we chose as entered into the Serial Monitor. We then made final alterations by integrating the ultrasonic sensor code into the code for the motors.
+
+## Results
+The only alterations to the setup were changing the pins from 9 and 10 to 6 and 7, respectively, and adding “float duration, distance” which stores the duration and distance values.
+
+In the loop, we adjusted the first “if” system to be contingent on if the distance in front of the ultrasonic sensor was greater than or less than 10. We also needed to have a flexible speed value, so we made a variable called “speedValue” and set it equal to “speed.toInt()” to have the number we enter in the serial monitor to be the speed of the motors. We placed this “speedValue” variable in place of the standard speed numbers included in the given code. We then placed negative signs in front of some of the “speedValue” variables. This altered the direction that each motor spins, so that if the motors were controlling a vehicle, that vehicle would go in the specified direction we want it to.
+
+The right and left motor code for the two motor system was not altered, so it was the exact same as shown in Figure ?. The code from Figure ?. was integrated into the entire code for the two motor system. Each void section from the ultrasonic sensor testing code was put into the same respective void section in the two motor system code. This allowed the code to stop the system when any object was detected within 10 cm of the ultrasonic sensor.
+
+## Discussion
+**Q: What is the resolution of this sensing system?**  
+**A:** The ultrasonic sensor was tested using a ruler to evaluate the precision of the sensor. During testing, the measured distance was typically about 5mm different from the actual distance. The result was consistent when using different objects such as paper, a phone, and a pencil, although the error ranged from approximately 3-10mm. When the object was moved by only 1mm, the sensor did not detect a change in distance. This indicates that the effective resolution of the system is several millimeters rather than a single millimeter.
+
+**Q: What is the minimum speed number for the motors to move forward?**  
+**A:** During motor testing, the minimum speed values required for the motors to move forward were determined by trial and error. The right motor began moving at a speed value of 30, while the left motor required a value of 50. This difference shows that the left motor was weaker, possibly due to it producing less torque or experiencing more resistance than the right motor. These results show that individual motors may behave differently and may require different control inputs for consistent movement.
+
+## Conclusion
+Through this lab, we learned how to use circuits and code in combination with an ultrasonic sensor to setup the motion for a small robot car system. By doing the code for the directions and speed of the motors, we gained valuable knowledge on real world applications of code. By testing the motors and adjusting the code rigorously, we learned how to test and troubleshoot a system. We are now aware of and able to use ultrasonic sensors and motors in our circuits, which will be useful for future applications like our projects and careers.
