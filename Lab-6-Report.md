@@ -17,7 +17,7 @@ This lab focused on using an ultrasonic sensor and motor driver to control the m
 To begin, we hooked up the circuit as shown in the lab manual. Then after connecting it to the computer, we copied and pasted the code for the ultrasonic sensor testing from the link provided into a new sketch on Arduino IDE (as shown in Figure ?). We opened the Serial Monitor from the Tools tab, then observed the change in distance values when objects were close to or far away from the ultrasonic sensor. We then used a calculator as a physical barrier that would be read by the sensor. We then lined up a ruler with the sensor and tested how accurately the readings would be when we moved the calculator a millimeter towards or away from the sensor.
 
 **Part 2:**
-We then moved the ultrasonic sensor to be hooked up at pins 6 and 7. Then we hooked up the motors and motor driver as shown in the lab manual. We then copied and pasted the provided code for the motors into a new sketch in Arduino IDE (as shown in Figures ?, ?, and ?). We then altered the code to fit our system and be able to move the motors in a forward, backward, left, or right direction at a specific speed we chose as entered into the Serial Monitor. We then made final alterations by integrating the ultrasonic sensor code into the code for the motors.
+We then moved the ultrasonic sensor to be hooked up at pins 6 and 7. Then we hooked up the motors and motor driver as shown in the lab manual. We then copied and pasted the provided code for the motors into a new sketch in Arduino IDE (as shown in Figures ?, ?, and ?). We then altered the code to fit our system and be able to move the motors in a forward, backward, left, or right direction at a specific speed we chose as entered into the Serial Monitor. We then made final alterations by integrating the ultrasonic sensor code into the code for the motors. Finally, we wrote our report on Word, used ChatGPT to convert it into GitHub code format, then pasted it onto a GitHub page.
 
 
 <img alt="GivenUltrasonicSensorCodeLab6DC" src="https://github.com/user-attachments/assets/23ace0dc-746d-4889-b8e4-8fe30ff5388f" />
@@ -72,3 +72,11 @@ The right and left motor code for the two motor system was not altered, so it wa
 
 ## Conclusion
 Through this lab, we learned how to use circuits and code in combination with an ultrasonic sensor to setup the motion for a small robot car system. By doing the code for the directions and speed of the motors, we gained valuable knowledge on real world applications of code. By testing the motors and adjusting the code rigorously, we learned how to test and troubleshoot a system. We are now aware of and able to use ultrasonic sensors and motors in our circuits, which will be useful for future applications like our projects and careers.
+
+## References
+OpenAI. (2026). ChatGPT (GPT-5.3) [Large language model]. 
+Used to assist with transcription and formatting of code for GitHub.
+https://chat.openai.com/
+
+BAE 305. (2026). Lab 6 – Moving with Purpose: Sensing and Mobility for Basic Robot Applications. 
+Department of Biosystems and Agricultural Engineering.
